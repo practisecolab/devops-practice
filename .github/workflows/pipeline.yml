@@ -1,0 +1,22 @@
+name: pipeline
+on:
+  workflow_dispatch:
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploying
+        run: echo"Deploying"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Testing
+        run: echo"testing"
+
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploying
+        run: echo"Deplying"
+
+    
