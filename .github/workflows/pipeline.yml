@@ -8,12 +8,14 @@ jobs:
       - name: Deploying
         run: echo"Deploying"
   test:
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: Testing
         run: echo"testing"
 
   deploy:
+    needs: [test]
     runs-on: ubuntu-latest
     steps:
       - name: Deploying
